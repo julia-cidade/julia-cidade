@@ -1,8 +1,8 @@
-# Olá, eu sou a Júlia 👋
+# Júlia Alencar Cidade
 
-**Desenvolvedora Front-end** | Estudante de Análise e Desenvolvimento de Sistemas
+`Desenvolvedora Front-end`
 
-Busco minha primeira oportunidade como **Desenvolvedora Front-end (Vue.js)**.
+Estudante de Análise e Desenvolvimento de Sistemas. Busco minha primeira oportunidade como **Desenvolvedora Front-end (Vue.js)**.
 
 ## O que faço
 
@@ -14,13 +14,9 @@ Busco minha primeira oportunidade como **Desenvolvedora Front-end (Vue.js)**.
 
 ## Ferramentas
 
-**Front-end:** Vue.js · JavaScript · Tailwind CSS
-**Banco de dados:** PostgreSQL
-**Design:** Figma
-**Outras linguagens:** PHP · C · C++
+<img src="https://skillicons.dev/icons?i=vue,js,tailwind,postgres,figma,php,c,cpp" alt="Vue.js, JavaScript, Tailwind CSS, PostgreSQL, Figma, PHP, C e C++" />
 
 ## Contato
 
 📧 juliacidade29@gmail.com
 💼 [linkedin.com/in/julia-cidade](https://linkedin.com/in/julia-cidade)
-📍 Juazeiro do Norte, CE
