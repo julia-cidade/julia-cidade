@@ -1,8 +1,8 @@
-# Júlia Alencar Cidade
+# 👩🏻‍💻 Júlia Cidade
 
 `Desenvolvedora Front-end`
 
-Estudante de Análise e Desenvolvimento de Sistemas. Busco minha primeira oportunidade como **Desenvolvedora Front-end (Vue.js)**.
+Desenvolvedora front-end com Vue.js, cursando Análise e Desenvolvimento de Sistemas. Busco minha primeira oportunidade na área.
 
 ## O que faço
 
