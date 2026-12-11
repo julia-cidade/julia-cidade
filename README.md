@@ -6,11 +6,11 @@ Desenvolvedora front-end com Vue.js, cursando Análise e Desenvolvimento de Sist
 
 ## O que faço
 
-- Desenvolvo interfaces web com **Vue.js**
-- Atuei como Desenvolvedora de Software no **NExTI**, em equipe, no desenvolvimento de um sistema web de gestão de estágios, com metodologias ágeis
-- Modelo bancos de dados (modelo conceitual e lógico) em **PostgreSQL**
-- Prototipo interfaces no **Figma**
-- Estou aprendendo animações com **JavaScript**
+- Desenvolvo interfaces web com **Vue.js** e **Tailwind CSS**
+- Crio protótipos e projetos de design no **Figma**
+- Tenho experiência como Desenvolvedora de Software no **NExTI**, atuei em um sistema web de gestão de estágios, com o uso de metodologias ágeis 
+- Modelo bancos de dados (modelo conceitual, lógico e físico) em **PostgreSQL**
+- Gosto de unir design e código para criar interfaces criativas e bem pensadas
 
 ## Ferramentas
 
