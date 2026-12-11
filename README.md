@@ -1,6 +1,6 @@
 # Olá, eu sou a Júlia 👋
 
-**Desenvolvedora Front-end ** | Estudante de Análise e Desenvolvimento de Sistemas
+**Desenvolvedora Front-end** | Estudante de Análise e Desenvolvimento de Sistemas
 
 Busco minha primeira oportunidade como **Desenvolvedora Front-end (Vue.js)**.
 
