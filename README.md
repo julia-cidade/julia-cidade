@@ -7,11 +7,11 @@ Desenvolvedora front-end com Vue.js, cursando Análise e Desenvolvimento de Sist
 ## O que faço
 
 - Desenvolvo interfaces web com **Vue.js** e **Tailwind CSS**
+- Projeto em destaque: [Site Vinci](https://julia-cidade.github.io/julia-cidade-vinci), site institucional de uma marca de automóveis feito em **Vue.js**
 - Crio protótipos e projetos de design no **Figma**
 - Atuei como Desenvolvedora de Software no **NExTI**, em um sistema web de gestão de estágios, com metodologias ágeis
 - Modelo bancos de dados (modelo conceitual, lógico e físico) em **PostgreSQL**
 - Gosto de unir design e código para criar interfaces criativas e bem pensadas
-- Projeto em destaque: [Site Vinci](https://julia-cidade.github.io/julia-cidade-vinci), site institucional de uma marca de automóveis feito em **Vue.js**
 
 ## Ferramentas
 
